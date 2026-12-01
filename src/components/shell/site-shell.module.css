@@ -1,0 +1,21 @@
+.skip {
+  position: fixed;
+  left: var(--gutter);
+  top: 0.75rem;
+  z-index: 110;
+  transform: translateY(-150%);
+  padding: 0.55rem 0.8rem;
+  background: var(--ice);
+  color: var(--obsidian);
+  border-radius: 999px;
+  text-decoration: none;
+  transition: transform 180ms ease;
+}
+
+.skip:focus {
+  transform: none;
+}
+
+.main {
+  flex: 1;
+}

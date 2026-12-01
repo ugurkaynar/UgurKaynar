@@ -1,0 +1,47 @@
+.section {
+  border-top: 1px solid var(--line);
+  padding-block: clamp(3.5rem, 8vw, 6rem);
+  scroll-margin-top: 6.5rem;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.5fr) minmax(14rem, 0.7fr);
+  gap: clamp(2rem, 5vw, 4.5rem);
+  align-items: start;
+}
+
+.copy {
+  display: grid;
+  gap: 1rem;
+  max-width: 40rem;
+  line-height: 1.6;
+}
+
+.facts {
+  display: grid;
+  gap: 1.35rem;
+  padding-top: 0.35rem;
+}
+
+.facts div {
+  padding-top: 0.85rem;
+  border-top: 1px solid var(--line);
+}
+
+.facts dt {
+  color: var(--muted);
+  font-size: 0.75rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.facts dd {
+  margin-top: 0.35rem;
+}
+
+@media (max-width: 800px) {
+  .grid {
+    grid-template-columns: 1fr;
+  }
+}

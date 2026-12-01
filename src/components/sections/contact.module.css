@@ -1,0 +1,31 @@
+.section {
+  background: var(--ink);
+  color: var(--bg);
+  padding-block: clamp(4rem, 10vw, 7rem);
+  scroll-margin-top: 6.5rem;
+}
+
+.section :focus-visible {
+  outline-color: var(--bg);
+}
+
+.text {
+  max-width: 28rem;
+  margin-top: 1.25rem;
+  color: color-mix(in srgb, var(--bg) 74%, transparent);
+  font-size: 1.15rem;
+  line-height: 1.55;
+}
+
+.links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem 1.5rem;
+  margin-top: 2rem;
+}
+
+.links a {
+  text-decoration: none;
+  border-bottom: 1px solid color-mix(in srgb, var(--bg) 45%, transparent);
+  padding-bottom: 0.1rem;
+}

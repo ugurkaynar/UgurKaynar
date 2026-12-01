@@ -1,0 +1,12 @@
+node_modules/
+.next/
+.next-local/
+.next-production/
+.git/
+coverage/
+out/
+build/
+*.log
+*.tsbuildinfo
+.env*
+*.pem
